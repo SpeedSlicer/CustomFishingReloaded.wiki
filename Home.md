@@ -17,7 +17,7 @@ Setup & Plugin Tutorial (WIP): [Setup](https://github.com/SpeedSlicer/CustomFish
 Configuration: [Config](https://github.com/SpeedSlicer/CustomFishingReloaded/wiki/Configuration)
 
 Commands: [Commands](https://github.com/SpeedSlicer/CustomFishingReloaded/wiki/Commands)
-Commands: 
+
 ### Credits
 **This plugin is based on the unmaintened ⭐ Custom Fishing ⭐ plugin by IlluzionzDev. 
 Check it out here:** [Spigot Page](https://www.spigotmc.org/resources/%E2%AD%90-custom-fishing-%E2%AD%90-%EF%B8%8F-1-8-1-19-customisible-fishing-rewards-%EF%B8%8F.53634/)
