@@ -16,6 +16,7 @@ Setup & Plugin Tutorial (WIP): [Setup](https://github.com/SpeedSlicer/CustomFish
 
 Configuration: [Config](https://github.com/SpeedSlicer/CustomFishingReloaded/wiki/Configuration)
 
+Commands: [Commands](https://github.com/SpeedSlicer/CustomFishingReloaded/wiki/Commands)
 Commands: 
 ### Credits
 **This plugin is based on the unmaintened ⭐ Custom Fishing ⭐ plugin by IlluzionzDev. 
