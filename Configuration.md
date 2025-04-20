@@ -30,4 +30,13 @@ The placeholders, formatted as {placeholder}, can be used anywhere in the config
 {player}: The player's name
 ### Name
 This is simply the name of this reward. It is used as an identifier to tell rewards apart, isn't used in the actual physical or virtual reward.
-```name: "Demo Reward"```
+```YAML
+name: "Demo Reward"
+```
+### Commands
+A list of commands that will be executed by the CONSOLE when the player finds this reward. For example, you can use the placeholder ```{player}``` to use the player's name. If this list is empty or set to null it won't execute any commands. This means you can remove this option from the config and no commands will be loaded.
+```YAML
+commands:
+  - "msg {player} demo"
+```
+
