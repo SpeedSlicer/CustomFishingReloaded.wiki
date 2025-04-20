@@ -8,6 +8,8 @@ Unlimited custom effects including titles and sounds
 Custom restrictions on what rewards can be found
 Custom items from fishing rewards
 and much more!
+### Supported Versions
+1.8 - 1.21.4
 
 # Quick Links
 Setup & Plugin Tutorial (WIP): [Setup](https://github.com/SpeedSlicer/CustomFishingReloaded/wiki/Setup)
